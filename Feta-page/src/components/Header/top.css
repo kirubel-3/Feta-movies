@@ -1,0 +1,200 @@
+.header_outer_container {
+    position: sticky;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 68px;
+    display: flex;
+    align-items: center;
+    color: #fff;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.75) 0%, rgba(0, 0, 0, 0) 100%);
+    z-index: 1;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.header_container {
+    width: 100%;
+    height: 68px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 4%;
+}
+
+.header_left,
+.header_right,
+.primary_navigation,
+.primary_navigation ul {
+    display: flex;
+    align-items: center;
+}
+
+.header_left {
+    min-width: 0;
+}
+
+.logo_link {
+    flex: 0 0 auto;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.header_logo {
+    width: 170px;
+    height: 44px;
+    object-fit: contain;
+    object-position: left center;
+}
+
+.primary_navigation {
+    margin-left: 26px;
+}
+
+.primary_navigation ul {
+    gap: 18px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.primary_navigation a {
+    color: #e5e5e5;
+    font-size: 14px;
+    line-height: 20px;
+    text-decoration: none;
+    transition: color 0.2s ease;
+    white-space: nowrap;
+}
+
+.primary_navigation a:hover,
+.primary_navigation a.active {
+    color: #fff;
+}
+
+.primary_navigation a.active {
+    font-weight: 700;
+}
+
+.header_right {
+    flex: 0 0 auto;
+    gap: 16px;
+    margin-left: 24px;
+}
+
+.header_icon_button,
+.profile_button,
+.mobile_menu_button {
+    border: 0;
+    padding: 0;
+    color: #fff;
+    background: transparent;
+    cursor: pointer;
+}
+
+.header_icon_button {
+    width: 24px;
+    height: 24px;
+    display: grid;
+    place-items: center;
+}
+
+.header_icon_button .material-symbols-outlined {
+    font-size: 24px;
+}
+
+.profile_button {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.profile_icon {
+    width: 32px;
+    height: 32px;
+    display: block;
+    border-radius: 4px;
+    background: linear-gradient(135deg, #e50914 0%, #b20710 100%);
+}
+
+.profile_icon span {
+    width: 32px;
+    height: 32px;
+    display: block;
+    border-radius: 4px;
+    background:
+        radial-gradient(circle at 50% 38%, #fff 0 18%, transparent 19%),
+        radial-gradient(circle at 50% 95%, #fff 0 31%, transparent 32%);
+    opacity: 0.95;
+}
+
+.profile_arrow {
+    display: inline-block;
+    font-size: 20px;
+    transition: transform 0.2s ease;
+}
+
+.profile_button:hover .profile_arrow {
+    transform: rotate(180deg);
+}
+
+.mobile_menu_button {
+    display: none;
+    align-items: center;
+    gap: 4px;
+    font-size: 13px;
+}
+
+@media (max-width: 900px) {
+
+    .header_outer_container,
+    .header_container {
+        height: 60px;
+    }
+
+    .header_container {
+        padding: 0 20px;
+    }
+
+    .header_logo {
+        width: 140px;
+        height: 40px;
+    }
+
+    .primary_navigation {
+        display: none;
+    }
+
+    .mobile_menu_button {
+        display: flex;
+        margin-left: auto;
+    }
+
+    .header_right {
+        margin-left: 14px;
+        gap: 12px;
+    }
+
+    .header_right .header_icon_button:first-child {
+        display: none;
+    }
+
+    .profile_arrow {
+        display: none;
+    }
+}
+
+@media (max-width: 480px) {
+    .header_logo {
+        width: 125px;
+    }
+
+    .header_right .header_icon_button:nth-child(2),
+    .profile_button {
+        display: none;
+    }
+
+    .header_right {
+        display: none;
+    }
+}

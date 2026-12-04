@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2172 724" width="2172" height="724" role="img" aria-label="Feta Movies Logo">
+  <defs>
+    
+    <linearGradient id="silverSheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="35%" stop-color="#F2F4F7" />
+      <stop offset="65%" stop-color="#DCE1E8" />
+      <stop offset="100%" stop-color="#FFFFFF" />
+    </linearGradient>
+
+    <linearGradient id="reelRimDepth" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D8DDE3" />
+      <stop offset="45%" stop-color="#7E858E" />
+      <stop offset="80%" stop-color="#3A3F45" />
+      <stop offset="100%" stop-color="#1A1D21" />
+    </linearGradient>
+
+    <linearGradient id="ribbonBandGrad" x1="0%" y1="30%" x2="100%" y2="70%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="28%" stop-color="#E6E9EE" />
+      <stop offset="55%" stop-color="#B8C0C8" />
+      <stop offset="82%" stop-color="#F5F7FA" />
+      <stop offset="100%" stop-color="#FFFFFF" />
+    </linearGradient>
+
+    <linearGradient id="dividerGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.15" />
+      <stop offset="25%" stop-color="#FFFFFF" stop-opacity="0.95" />
+      <stop offset="75%" stop-color="#FFFFFF" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.15" />
+    </linearGradient>
+
+    <linearGradient id="arcGrad" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.1" />
+      <stop offset="18%" stop-color="#FFFFFF" stop-opacity="0.95" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="1" />
+      <stop offset="82%" stop-color="#FFFFFF" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.1" />
+    </linearGradient>
+  </defs>
+
+  
+  
+  <g id="cinema-reel-icon">
+    
+    <path d="M 382 142 C 435 125, 495 185, 502 285 C 507 355, 482 420, 442 455 L 402 435 C 435 400, 452 340, 446 272 C 440 192, 392 145, 345 148 Z" fill="url(#reelRimDepth)" />
+
+    
+    <g transform="translate(322, 322) rotate(-24)">
+      <ellipse cx="0" cy="0" rx="148" ry="198" fill="url(#silverSheen)" />
+      
+      <ellipse cx="0" cy="0" rx="28" ry="37" fill="#000000" />
+      
+      <ellipse cx="0" cy="-118" rx="25" ry="34" fill="#000000" />
+      <ellipse cx="108" cy="-36" rx="25" ry="34" fill="#000000" />
+      <ellipse cx="67" cy="96" rx="25" ry="34" fill="#000000" />
+      <ellipse cx="-67" cy="96" rx="25" ry="34" fill="#000000" />
+      <ellipse cx="-108" cy="-36" rx="25" ry="34" fill="#000000" />
+    </g>
+
+    
+    <path d="M 92 432 C 88 375, 148 318, 225 282 C 165 322, 124 372, 128 424 C 132 478, 185 512, 268 518 C 168 525, 96 492, 92 432 Z" fill="url(#silverSheen)" />
+
+    
+    <g id="film-strip">
+      <path d="M 118 446
+               C 210 472, 345 415, 462 348
+               C 528 310, 582 318, 602 396
+               L 602 476
+               C 582 406, 528 400, 462 438
+               C 345 505, 210 562, 118 526 Z" fill="url(#ribbonBandGrad)" />
+
+      <path d="M 176 474
+               C 256 485, 362 434, 466 374
+               C 522 342, 566 346, 586 408
+               L 586 446
+               C 566 390, 522 386, 466 418
+               C 362 478, 256 525, 176 512 Z" fill="#000000" />
+
+      
+      <polygon points="228,480 242,477 244,515 230,518" fill="#E8ECF1" />
+      <polygon points="292,462 307,456 310,494 295,500" fill="#D5DCE4" />
+      <polygon points="358,432 373,424 377,462 362,470" fill="#C4CDD7" />
+      <polygon points="424,395 439,386 444,424 429,433" fill="#DDE2E8" />
+      <polygon points="488,358 503,352 509,388 494,394" fill="#F2F5F8" />
+      <polygon points="542,354 555,362 562,398 549,390" fill="#FFFFFF" />
+
+      
+      <polygon points="196,456 208,458 208,468 196,466" fill="#000000" />
+      <polygon points="222,458 234,458 234,468 222,468" fill="#000000" />
+      <polygon points="248,456 260,454 261,464 249,466" fill="#000000" />
+      <polygon points="274,450 286,447 288,457 276,460" fill="#000000" />
+      <polygon points="300,441 312,437 314,447 302,451" fill="#000000" />
+      <polygon points="326,430 338,425 341,435 329,440" fill="#000000" />
+      <polygon points="352,417 364,411 367,421 355,427" fill="#000000" />
+      <polygon points="378,403 390,396 394,406 382,413" fill="#000000" />
+      <polygon points="404,388 416,381 420,391 408,398" fill="#000000" />
+      <polygon points="430,372 442,365 446,375 434,382" fill="#000000" />
+      <polygon points="456,356 468,350 472,360 460,366" fill="#000000" />
+      <polygon points="482,342 494,337 498,347 486,352" fill="#000000" />
+      <polygon points="508,332 520,330 524,340 512,342" fill="#000000" />
+      <polygon points="534,330 546,333 549,343 537,340" fill="#000000" />
+      <polygon points="558,338 569,346 571,356 560,348" fill="#000000" />
+      <polygon points="578,356 587,368 588,378 579,366" fill="#000000" />
+
+      <polygon points="196,522 208,524 208,534 196,532" fill="#000000" />
+      <polygon points="222,524 234,524 234,534 222,534" fill="#000000" />
+      <polygon points="248,521 260,519 261,529 249,531" fill="#000000" />
+      <polygon points="274,515 286,512 288,522 276,525" fill="#000000" />
+      <polygon points="300,506 312,502 314,512 302,516" fill="#000000" />
+      <polygon points="326,495 338,490 341,500 329,505" fill="#000000" />
+      <polygon points="352,482 364,476 367,486 355,492" fill="#000000" />
+      <polygon points="378,468 390,461 394,471 382,478" fill="#000000" />
+      <polygon points="404,453 416,446 420,456 408,463" fill="#000000" />
+      <polygon points="430,437 442,430 446,440 434,447" fill="#000000" />
+      <polygon points="456,421 468,415 472,425 460,431" fill="#000000" />
+      <polygon points="482,407 494,402 498,412 486,417" fill="#000000" />
+      <polygon points="508,397 520,395 524,405 512,407" fill="#000000" />
+      <polygon points="534,395 546,398 549,408 537,405" fill="#000000" />
+      <polygon points="558,403 569,411 571,421 560,413" fill="#000000" />
+      <polygon points="578,421 587,433 588,443 579,431" fill="#000000" />
+    </g>
+  </g>
+
+  
+  <path d="M 638 238 C 640 315, 640 415, 638 492 C 636 415, 636 315, 638 238 Z" fill="url(#dividerGrad)" />
+
+  
+  <text x="682" y="468" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="242" font-weight="700" letter-spacing="-6" fill="#FFFFFF">Feta</text>
+
+  
+  <g id="movies-wordmark">
+    <text x="1142" y="468" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="214" font-weight="600" letter-spacing="-4" fill="url(#silverSheen)">M</text>
+
+    
+    <g id="play-button-o">
+      <circle cx="1438" cy="396" r="78" fill="none" stroke="url(#silverSheen)" stroke-width="18" />
+      <polygon points="1418,354 1482,396 1418,438" fill="#FFFFFF" />
+    </g>
+
+    <text x="1526" y="468" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="214" font-weight="600" letter-spacing="-4" fill="url(#silverSheen)">v</text>
+
+    
+    <g id="letter-i">
+      <rect x="1668" y="324" width="38" height="144" rx="2" fill="url(#silverSheen)" />
+      <circle cx="1687" cy="276" r="21" fill="url(#silverSheen)" />
+    </g>
+
+    <text x="1726" y="468" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="214" font-weight="600" letter-spacing="-4" fill="url(#silverSheen)">e</text>
+
+    <text x="1854" y="468" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="214" font-weight="600" letter-spacing="-4" fill="url(#silverSheen)">s</text>
+  </g>
+
+  
+  <path d="M 745 524
+           C 1080 482, 1620 482, 1985 524
+           C 1620 496, 1080 496, 745 524 Z" fill="url(#arcGrad)" />
+</svg>
